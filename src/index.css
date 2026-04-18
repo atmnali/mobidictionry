@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: linear-gradient(140deg, #1a1c2d 0%, #10103f 100%);
+  color: #f0f0f7;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.2rem;
+}
+
+header h1 {
+  margin-bottom: 0.2rem;
+}
+
+header p {
+  margin: 0 0 1.4rem;
+  color: #ccccdd;
+}
+
+.search-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.search-form input {
+  border: 1px solid #5f6e99;
+  border-radius: 0.45rem;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #f8f8ff;
+  padding: 0.75rem 0.9rem;
+  font-size: 1rem;
+}
+
+.search-form button {
+  font-weight: 700;
+  border: 0;
+  border-radius: 0.45rem;
+  background-color: #4a79c9;
+  color: white;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+}
+
+.search-form button:hover {
+  background-color: #365ea5;
+}
+
+.status {
+  margin-bottom: 0.9rem;
+}
+
+.status.error {
+  color: #ff8b8b;
+}
+
+.card {
+  background: rgba(18, 22, 44, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.card h2 {
+  margin: 0;
+}
+
+.phonetic {
+  color: #a6b5e0;
+  margin: 0.2rem 0 0.9rem;
+}
+
+.meaning h3 {
+  margin: 0.75rem 0 0.35rem;
+  font-size: 1rem;
+  text-transform: capitalize;
+}
+
+.meaning ol {
+  margin: 0.25rem 0 0.8rem;
+  padding-left: 1.2rem;
+}
+
+.example {
+  color: #dcdff0;
+  margin: 0.2rem 0 0.5rem;
+}
+
+.synonyms {
+  color: #a1c2ee;
+  margin: 0;
+}
+
+.source {
+  margin-top: 1rem;
+  color: #b1b8dc;
+  font-size: 0.87rem;
+}
+
+a {
+  color: #9bbeff;
+}
